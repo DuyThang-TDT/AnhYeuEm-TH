@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12051f">
+<title>Anh yêu Bebi ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars"></div><div id="particles"></div>
+
+<header class="topbar">
+  <div class="brand">A <span>♥</span> B</div>
+  <div class="music-pill" id="musicBtn">♫ <span id="musicText">Bật nhạc</span></div>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content reveal">
+    <div class="eyebrow">MỘT GÓC NHỎ DÀNH RIÊNG CHO BEBI</div>
+    <h1>Anh yêu <em>Bebi</em> <span>♥</span></h1>
+    <p>Cảm ơn em đã xuất hiện trong cuộc đời anh.</p>
+    <div class="chips"><span>📅 15/08</span><span>💗 Love you Bebi</span></div>
+    <button class="main-btn" id="startBtn">Bắt đầu hành trình <b>→</b></button>
+    <div class="scroll">⌄<small>Cuộn xuống</small></div>
+  </div>
+</section>
+
+<main id="journey">
+<section class="section story reveal">
+  <div class="num">01</div>
+  <div class="section-copy"><div class="eyebrow">CÂU CHUYỆN CỦA CHÚNG MÌNH</div>
+  <h2>Ngày 15/08/2026 ❤️</h2>
+  <p>Ngày 15/8, một ngày tưởng như bình thường... nhưng đối với anh, đó là ngày thế giới của anh trở nên thật đẹp vì có em.</p>
+  <p>Anh mong cảm xúc của chúng mình hiện tại không phải là nhất thời, I Love You.</p></div>
+  <div class="polaroid"><img src="images/romantic-background.png"><span>15/08 — ngày đặc biệt</span></div>
+</section>
+
+<section class="section memories reveal">
+  <div class="num">02</div><div class="eyebrow">NHỮNG KHOẢNH KHẮC CỦA CHÚNG MÌNH</div><h2>Điều anh muốn giữ mãi 📸</h2>
+  <div class="gallery">
+
+    <div class="photo">
+        <img src="images/5ad7d021-eb7b-4793-a529-96dbe605a7cb.png" alt="Bebi ❤️">
+        <div class="photo-overlay">
+            <span>Khoảnh khắc của chúng mình ❤️</span>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="images/74514ef4-6969-49b9-8148-6560b436c37d.png" alt="Bebi ❤️">
+        <div class="photo-overlay">
+            <span>Một ngày thật đáng nhớ 💕</span>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="images/bb49b794-aa44-4b52-875e-ef1d801adc50.png" alt="Anh & Bebi ❤️">
+        <div class="photo-overlay">
+            <span>Có em là điều thật tuyệt ❤️</span>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="images/f4561638-f8e5-4ac0-bce7-f3d0f21c614b.png" alt="Anh & Bebi ❤️">
+        <div class="photo-overlay">
+            <span>Điều Anh muốn giữ mãi 💗</span>
+        </div>
+    </div>
+
+</div>
+  <p class="tip">Ảnh được lưu ngay trên trình duyệt của máy này, không tải lên đâu cả. 🔒</p>
+</section>
+
+<section class="section counter-section reveal">
+  <div class="num">03</div><div class="eyebrow">CHÚNG MÌNH ĐÃ BÊN NHAU</div><h2>Đến Hôm Nay</h2>
+  <div class="count-grid"><div><strong id="days">0</strong><span>Ngày</span></div><div><strong id="hours">00</strong><span>Giờ</span></div><div><strong id="minutes">00</strong><span>Phút</span></div><div><strong id="seconds">00</strong><span>Giây</span></div></div>
+  <div class="love-line">Mỗi giây trôi qua, anh lại yêu em nhiều hơn một chút nữa... ♥</div>
+</section>
+
+<section class="section letter-section reveal">
+  <div class="num">04</div><div class="eyebrow">ĐIỀU ANH MUỐN NÓI VỚI BEBI</div><h2>Một bức thư 💌</h2>
+  <div class="envelope" id="envelope"><div class="letter-paper"><div id="typed"></div><button id="letterBtn">Mở tiếp lá thư 💌</button></div></div>
+</section>
+
+<section class="section gift-section reveal">
+  <div class="num">05</div><div class="eyebrow">MÓN QUÀ ĐẶC BIỆT CHO BEBI</div><h2>Bebi hãy nhấn vào hộp quà nhé 🎁</h2>
+  <button class="gift" id="giftBtn"><span>🎁</span><small>Nhấn để mở quà</small></button>
+  <div id="surprise" class="surprise hidden">
+    <div class="fireworks">✦ ✧ ✦</div><div class="heart-big">♥</div>
+    <h2>Anh yêu Bebi</h2><p>Cảm ơn em vì đã đến và làm cuộc đời anh trở nên thật ý nghĩa.</p>
+    <div class="signature">— Anh yêu của Bebi —</div>
+    <h3>Bebi Có yêu anh khôngggggggg 🥺</h3>
+    <div class="choice"><button id="yesBtn">Có ❤️</button><button id="thinkBtn">Kó 😳</button></div>
+  </div>
+</section>
+</main>
+
+<div id="yesModal" class="modal hidden"><div class="modal-card"><div class="heart-big">♥</div><h2>YAYYYY! ❤️</h2><p>Vậy từ hôm nay Anh chính thức có Bebi rồi nhé!</p><button id="closeModal">Thơm Anh Cái🤗</button></div></div>
+
+<footer>Made with infinite love · Anh ❤️ Bebi · 15/08</footer>
+<audio id="music" loop src="music/snaptik.vn_7666765300532137237.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
